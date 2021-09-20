@@ -2,7 +2,7 @@
 ## DNS
 ### network centralization
 
-+ Giovane C. M. Moura, Sebastian Castro, Wes Hardaker, Maarten Wullink, Cristian Hesselman. **Clouding up the Internet: how centralized is DNS traffic becoming?** in Proc. of IMC'21.
++ Giovane C. M. Moura, Sebastian Castro, Wes Hardaker, Maarten Wullink, Cristian Hesselman. **Clouding up the Internet: how centralized is DNS traffic becoming?** in Proc. of IMC'20.
 + Trinh Viet Doan, Justus Fries, Vaibhav Bajpai. **Evaluating Public DNS Services in the Wake of Increasing Centralization of DNS**. in Proc. of IFIP'21.
 
 ### DNS analysis
