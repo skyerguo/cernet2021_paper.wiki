@@ -17,6 +17,8 @@
 
 ### IPv6 evolving
 
++ Enric Pujol, Philipp Richter, Anja Feldmann. **Understanding the Share of IPv6 Traffic in a Dual-Stack ISP**. in Proc. of PAM'17.
+
 ### Traffic + Event(Covid-19)
 
 + Anja Feldmann, Oliver Gasser, Franziska Lichtblau, Enric Pujol, Ingmar Poese, Christoph Dietzel, Daniel Wagner, Matthias Wichtlhuber, Juan Tapiador, Narseo Vallina-Rodriguez, Oliver Hohlfeld, Georgios Smaragdakis. **Implications of the COVID-19 Pandemic on the Internet Traffic**. in Proc. of IMC'20.
