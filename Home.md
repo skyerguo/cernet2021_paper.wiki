@@ -3,7 +3,7 @@
 ### network centralization
 
 + Giovane C. M. Moura, Sebastian Castro, Wes Hardaker, Maarten Wullink, Cristian Hesselman. **Clouding up the Internet: how centralized is DNS traffic becoming?** in Proc. of IMC'20.
-总结：
+### 总结：
 文章收集了两个国家代码顶级域（ccTLD）的DNS根服务器流量来计算DNS集中度。对两个 ccTLD 的所有查询中，超过30%来自5家大型云提供商。其中集中化的一个积极方面：一旦云提供商部署了一项安全功能，例如QNAME最小化，它就会迅速使大量用户受益。文章还分析和比较来自一些大的云提供商的查询模式及其解析器基础架构。结果表明，尽管规模很大，但可以看到它们在采用最新协议方面远非同质，并且在 IPv6、DNSSEC 和 QNAME 最小化部署方面表现出很大的多样性。
 论文要点：
 文章先介绍了两类DNS服务器，第一类是国家和地区顶级域（ccTLD）。文章将权威DNS traﬃc传入查询分析为.nl 和 .nz。 从每个ccTLD，评估过去三年的其中一周数据。在评估期间，.nz 有 140-141K 二级域名和 569-580K 三级域名。第二类是DNS 根服务器位于DNS基础架构的顶部。
