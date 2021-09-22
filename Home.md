@@ -5,7 +5,7 @@
 + Giovane C. M. Moura, Sebastian Castro, Wes Hardaker, Maarten Wullink, Cristian Hesselman. **Clouding up the Internet: how centralized is DNS traffic becoming?** in Proc. of IMC'20.
 ### 总结：
 文章收集了两个国家代码顶级域（ccTLD）的DNS根服务器流量来计算DNS集中度。对两个 ccTLD 的所有查询中，超过30%来自5家大型云提供商。其中集中化的一个积极方面：一旦云提供商部署了一项安全功能，例如QNAME最小化，它就会迅速使大量用户受益。文章还分析和比较来自一些大的云提供商的查询模式及其解析器基础架构。结果表明，尽管规模很大，但可以看到它们在采用最新协议方面远非同质，并且在 IPv6、DNSSEC 和 QNAME 最小化部署方面表现出很大的多样性。
-论文要点：
+### 论文要点：
 文章先介绍了两类DNS服务器，第一类是国家和地区顶级域（ccTLD）。文章将权威DNS traﬃc传入查询分析为.nl 和 .nz。 从每个ccTLD，评估过去三年的其中一周数据。在评估期间，.nz 有 140-141K 二级域名和 569-580K 三级域名。第二类是DNS 根服务器位于DNS基础架构的顶部。
 
 文章总共研究了557亿次DNS查询和响应（.nl 约为 300 亿，.nz 约为 120 亿，B-Root 约为 140 亿）。可以观察到ccTLD和B-Root 在观察到的年份中都出现了traﬃc 增长。.nz 在此期间保持相同数量的权威服务器，查询量增长了 55%。.nl 同期增长了 88%。文章将垃圾流量定义为任何不产生 NOERROR RCODE 的查询。对于大多数查询.nl(∼ 86%)和.nz(71%)都是有效的。根服务器通常会有大量的垃圾查询，11个查询分布中约只有百分之三十左右的查询对数据集有效。
