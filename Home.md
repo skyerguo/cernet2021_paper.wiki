@@ -23,6 +23,7 @@ DNS 存储多种类型的资源记录 (RR)。 A 和 AAAA 记录分别将域名�
 
 + Peter B. Danzig, Katia Obraczka, Anant Kumar. **An Analysis of Wide-Area Name Server Traffic: A Study of the Internet Domain Name System**. in Proc. of SIGCOMM'92.
 + Matteo Dell'Amico, Leyla Bilge, Ashwin Kumar Kayyoor, Petros Efstathopoulos, Pierre-Antoine Vervier. **Lean On Me: Mining Internet Service Dependencies From Large-Scale DNS Data**. in Proc. of ACSAC'17.
++ Donghui Yang, Zhenyu Li, Gareth Tyson. **A Deep Dive into DNS Query Failures**. in Proc. of ATC'20.
 
 ### "CNAME" analysis
 
@@ -32,6 +33,7 @@ DNS 存储多种类型的资源记录 (RR)。 A 和 AAAA 记录分别将域名�
 ### IPv6 evolving
 
 + Enric Pujol, Philipp Richter, Anja Feldmann. **Understanding the Share of IPv6 Traffic in a Dual-Stack ISP**. in Proc. of PAM'17.
++ Shize Zhang, Hui Zhang, Jiahai Yang, Guanglei Song, Jianping Wu. **Measurement and Analysis of Adult Websites in IPv6 Networks**. in Proc. of APNOMS'19.
 
 ### Traffic + Event(Covid-19)
 
