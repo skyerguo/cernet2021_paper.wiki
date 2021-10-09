@@ -24,6 +24,7 @@ DNS 存储多种类型的资源记录 (RR)。 A 和 AAAA 记录分别将域名�
 + Peter B. Danzig, Katia Obraczka, Anant Kumar. **An Analysis of Wide-Area Name Server Traffic: A Study of the Internet Domain Name System**. in Proc. of SIGCOMM'92.
 + Matteo Dell'Amico, Leyla Bilge, Ashwin Kumar Kayyoor, Petros Efstathopoulos, Pierre-Antoine Vervier. **Lean On Me: Mining Internet Service Dependencies From Large-Scale DNS Data**. in Proc. of ACSAC'17.
 + Donghui Yang, Zhenyu Li, Gareth Tyson. **A Deep Dive into DNS Query Failures**. in Proc. of ATC'20.
+M. Nawrocki, M. Jonker, T. C. Schmidt, and M. Wählisch. 2021. The Far Side of DNS Amplification: Tracing the DDoS Attack Ecosystem from the Internet Core. In Proceedings of ACM Internet Measurement Conference (IMC ’21). ACM, New York, NY, USA, 16 pages. https://doi.org/10.1145/3487552.3487835
 
 ### "CNAME" analysis
 
