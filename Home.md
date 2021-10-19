@@ -35,6 +35,7 @@ M. Nawrocki, M. Jonker, T. C. Schmidt, and M. Wählisch. 2021. The Far Side of D
 
 + Enric Pujol, Philipp Richter, Anja Feldmann. **Understanding the Share of IPv6 Traffic in a Dual-Stack ISP**. in Proc. of PAM'17.
 + Shize Zhang, Hui Zhang, Jiahai Yang, Guanglei Song, Jianping Wu. **Measurement and Analysis of Adult Websites in IPv6 Networks**. in Proc. of APNOMS'19.
++ Qiang Li, Tao Qin, Xiaohong Guan, Qinghua Zheng. **Empirical analysis and comparison of IPv4-IPv6 traffic: A case study on the campus network**. in Proc. of ICON'12.
 
 ### Traffic + Event(Covid-19)
 
